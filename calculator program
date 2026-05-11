@@ -1,0 +1,34 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, choice;
+    while (true) {
+        cout << "\n calculator program \n";
+        cout << "1. Add \n" ;
+        cout << "2. Subract \n";
+        cout << "3. Mult \n";
+        
+        cout << "Your choice";
+        cin >> choice;
+        
+        if (choice == 4) {
+            cout << "Good bye";
+            break;
+        }
+        
+        cout << "enter any no: ";
+        cin >> a >> b;
+        
+        if (choice == 1) {
+            cout << "result" << a + b << endl;
+        
+        }
+        
+        else if (choice == 3) { 
+            cout << "result" << a - b << endl;
+        }    
+        
+        
+    }            
+}
